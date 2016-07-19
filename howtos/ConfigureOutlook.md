@@ -8,7 +8,7 @@ Before you can send email by running a ManyWho flow you should configure the Out
 
 ##### Step 1: Enable POP and IMAP
 
-- Sign in to Gmail.
+- Sign in to Outlook.
 - Click the gear in the top right.
 - Select Settings.
 - Click Options.
