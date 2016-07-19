@@ -4,5 +4,5 @@
 
 Some helpful how tos about this service.
 
-[[Configure Gmail|ConfigureGmail]]
-[[Configure Outlook|ConfigureOutlook]]
+- [[Configure Gmail|ConfigureGmail]]
+- [[Configure Outlook|ConfigureOutlook]]
