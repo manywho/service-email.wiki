@@ -19,3 +19,5 @@ Username | String | ✔ | The username of the account to send emails E.g. exampl
 Password | Password | ✔ | The password of the account to send emails
 Transport | String | ✔ | Transport type can be "plain", "ssl" or "tls"
 
+##### Note
+> To learn who to configure specific email providers check the [[How Tos|HowTos]] section.
