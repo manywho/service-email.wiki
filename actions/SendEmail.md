@@ -2,7 +2,7 @@
 
 ##### Send an email
 
-Use this action you can send an email, and specify the destination to, cc, bcc and attachments.
+Using this action you can send an email, and specify the destination to, cc, bcc and attachments.
 
 **Inputs**
 
@@ -20,3 +20,9 @@ Name | Type | Required | Description
 **Outputs**
 
 There isn't any output for this action
+
+<aside class="notice">
+<b>Debug Mode</b><br/>
+ If this action is used in debug mode, you will be able to receive the most basic errors like wrong password, host, etc.
+ You can run it in debug mode to check that everything works, but it will have an impact in the performance.
+</aside>
