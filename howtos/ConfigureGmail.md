@@ -20,7 +20,7 @@ Before you can send email by running a ManyWho flow you should configure the Gma
 All the configuration parameters needed can be found in the Gmail Site (section: "Outgoing Mail (SMTP) Server")
 https://support.google.com/mail/troubleshooter/1668960?hl=en-GB&rd=1
 
-When you are installing the email service you will need to write this values.
+When you are installing the email service you will need to introduce these values.
 
 Configuration Name | Value
 ---- | -----------
