@@ -6,7 +6,7 @@ When installing the Service, you should use the following settings:
 
 **Connection Uri**
 
-`https://services.manywho.com/api/email/1`
+`https://services-staging.manywho.com/api/email/1`
 
 
 **Configuration Values**
